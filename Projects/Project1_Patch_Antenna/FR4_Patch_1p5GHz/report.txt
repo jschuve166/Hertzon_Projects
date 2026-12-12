@@ -1,7 +1,0 @@
-Plotted to '\\wsl.localhost\Ubuntu-24.04\home\jack\Engineering\Hertzon_Projects\Projects\Project1_Patch_Antenna\FR4_Patch_1p5GHz\FR4_Patch_1p5GHz-F_Cu.gbr'.
-Plotted to '\\wsl.localhost\Ubuntu-24.04\home\jack\Engineering\Hertzon_Projects\Projects\Project1_Patch_Antenna\FR4_Patch_1p5GHz\FR4_Patch_1p5GHz-B_Cu.gbr'.
-Plotted to '\\wsl.localhost\Ubuntu-24.04\home\jack\Engineering\Hertzon_Projects\Projects\Project1_Patch_Antenna\FR4_Patch_1p5GHz\FR4_Patch_1p5GHz-F_Mask.gbr'.
-Plotted to '\\wsl.localhost\Ubuntu-24.04\home\jack\Engineering\Hertzon_Projects\Projects\Project1_Patch_Antenna\FR4_Patch_1p5GHz\FR4_Patch_1p5GHz-B_Mask.gbr'.
-Plotted to '\\wsl.localhost\Ubuntu-24.04\home\jack\Engineering\Hertzon_Projects\Projects\Project1_Patch_Antenna\FR4_Patch_1p5GHz\FR4_Patch_1p5GHz-Edge_Cuts.gbr'.
-Created Gerber job file '\\wsl.localhost\Ubuntu-24.04\home\jack\Engineering\Hertzon_Projects\Projects\Project1_Patch_Antenna\FR4_Patch_1p5GHz\FR4_Patch_1p5GHz-job.gbrjob'.
-Info: Done.
