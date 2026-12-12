@@ -238,3 +238,6 @@ __marimo__/
 /Projects/Project1_Patch_Antenna/FR4_Patch_*/*.gbr
 /Projects/Project1_Patch_Antenna/FR4_Patch_*/*.gbrjob
 /Projects/Project1_Patch_Antenna/FR4_Patch_*/report.txt
+
+# Local Hertzon startup examples
+/Projects/Initial_Examples_Startup/
