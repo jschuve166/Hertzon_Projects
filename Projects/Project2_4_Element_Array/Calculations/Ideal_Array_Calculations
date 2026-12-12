@@ -1,0 +1,40 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Array parameters
+c = 299792458
+f = 2.4e9
+wavelength = c / f
+k = 2 * np.pi / wavelength
+N = 4                            # Number of Elements
+d = wavelength / 2               # Element Spacing
+
+# Progressive phase shift
+beta = np.deg2rad(0)
+
+# Observation angles
+theta = np.linspace(0, 2 * np.pi, 3601)
+
+# Initialize complex array factor
+AF = np.zeros_like(theta, dtype=complex)
+
+# Superposition of four ideal sources
+for n in range(N):
+    AF += np.exp(1j * n * (k * d * np.sin(theta) + beta))
+
+# Normalize magnitude
+AF_mag = np.abs(AF)
+AF_mag /= np.max(AF_mag)
+
+# Plot radiation pattern
+fig, ax = plt.subplots(layout='constrained')
+
+ax.plot(np.rad2deg(theta), AF_mag)
+ax.set_xlabel('Observation angle (degrees)')
+ax.set_ylabel('Normalized array factor magnitude')
+ax.set_xlim(0, 360)
+ax.set_xticks(np.arange(0, 361, 45))
+ax.grid(True, alpha=0.3)
+ax.set_title('4-Element Linear Array')
+
+plt.show()
