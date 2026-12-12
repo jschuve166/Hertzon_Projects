@@ -223,4 +223,13 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Downloaded Hertzon Linux installer
-/Hertzon-*-linux/
+/Utilities/Hertzon-*-linux/
+
+# Generated Hertzon simulation results
+*.hznresults/
+/Projects/**/results/
+
+# KiCad local settings, locks, and history
+*.kicad_prl
+~*.lck
+.history/

@@ -15,8 +15,8 @@ After cloning, initialize the source checkout with:
 git submodule update --init --recursive
 ```
 
-The extracted Linux installer is kept locally in `Hertzon-0.4.19-linux/`. The installed application is in `~/.local/share/hertzon`. To launch it in WSL with the software rendering settings used on this machine:
+The extracted Linux installer is kept locally in `Utilities/Hertzon-0.4.19-linux/`. The installed application is in `~/.local/share/hertzon`. To launch it in WSL with the software rendering settings used on this machine:
 
 ```bash
-LIBGL_ALWAYS_SOFTWARE=1 QT_QPA_PLATFORM=xcb ~/.local/bin/hertzon
+./Utilities/launch-hertzon
 ```

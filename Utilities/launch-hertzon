@@ -1,0 +1,9 @@
+#!/bin/sh
+
+launcher="$HOME/.local/bin/hertzon"
+if [ ! -x "$launcher" ]; then
+    printf 'Hertzon launcher not found at %s. Run the Hertzon Linux installer first.\n' "$launcher" >&2
+    exit 1
+fi
+
+LIBGL_ALWAYS_SOFTWARE=1 QT_QPA_PLATFORM=xcb exec "$launcher" "$@"
