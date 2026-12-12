@@ -235,6 +235,6 @@ __marimo__/
 .history/
 
 # Generated patch antenna fabrication exports
-/Projects/Project1_Patch_Antenna/FR4_Patch_*/*.gbr
-/Projects/Project1_Patch_Antenna/FR4_Patch_*/*.gbrjob
-/Projects/Project1_Patch_Antenna/FR4_Patch_*/report.txt
+/Projects/Project1_Patch_Antenna/KiCAD_Files/*.gbr
+/Projects/Project1_Patch_Antenna/KiCAD_Files/*.gbrjob
+/Projects/Project1_Patch_Antenna/KiCAD_Files/report.txt
