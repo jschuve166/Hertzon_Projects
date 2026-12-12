@@ -1,0 +1,3 @@
+[submodule "Hertzon_Source"]
+	path = Hertzon_Source
+	url = https://github.com/c8501024/Hertzon.git
