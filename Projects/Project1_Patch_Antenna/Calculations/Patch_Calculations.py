@@ -6,9 +6,9 @@ Analytical patch dimensions and inset feed matching.
 import math
 
 c = 299_792_458  # Speed of light (m/s)
-er = 4.4        # Relative permittivity
-h = 1.51e-3     # Dielectric thickness (m)
-tan_d = 0.02    # Dielectric loss tangent
+er = 4.65        # Relative permittivity
+h = 1.524e-3     # Dielectric thickness (m)
+tan_d = 0.014    # Dielectric loss tangent
 Z0 = 50         # Target feed impedance (Ohms)
 gap = 0.5e-3    # Inset clearance on each side (m)
 f0 = 1.5e9      # Target resonant frequency (Hz)
