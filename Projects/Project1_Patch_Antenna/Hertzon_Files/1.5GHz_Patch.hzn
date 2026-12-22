@@ -922,6 +922,495 @@
    "connectors": []
   },
   {
+   "name": "Patch_V4",
+   "units": "mm",
+   "kind": "3d",
+   "settings": {
+    "SolutionType": "Modal",
+    "AutoOpen": "Auto Open",
+    "AutoOpenBoundary": "Auto",
+    "AutoOpenPadding": "",
+    "FilterAirMargin": "12mm",
+    "MaterialOverride": "True"
+   },
+   "variables": {
+    "stk_F_Cu_t": "35.6um",
+    "stk_F_Cu_B_Cu_t": "1.524mm",
+    "stk_B_Cu_t": "35.6um",
+    "stk_F_Cu_z": "stk_F_Cu_B_Cu_t + stk_B_Cu_t",
+    "stk_F_Cu_B_Cu_z": "stk_B_Cu_t",
+    "stk_B_Cu_z": "0",
+    "stk_total": "stk_F_Cu_t + stk_F_Cu_B_Cu_t + stk_B_Cu_t",
+    "stk_F_Cu_zs": "stk_F_Cu_z",
+    "stk_B_Cu_zs": "stk_B_Cu_z + stk_B_Cu_t"
+   },
+   "objects": [
+    {
+     "name": "Sub_F_Cu_B_Cu",
+     "history": [
+      {
+       "kind": "CreateBox",
+       "props": {
+        "Position": "0,0,stk_F_Cu_B_Cu_z",
+        "XSize": "80",
+        "YSize": "80",
+        "ZSize": "stk_F_Cu_B_Cu_t"
+       },
+       "suppressed": false
+      }
+     ],
+     "material": "KB-6167F",
+     "solve_inside": true,
+     "model": true,
+     "color": "#bebebe",
+     "transparency": 0.6,
+     "wireframe": false,
+     "visible": true,
+     "consumed_by": null,
+     "group": "Stackup",
+     "orientation": "stk_Board"
+    },
+    {
+     "name": "F_Cu_1",
+     "history": [
+      {
+       "kind": "CreatePolyline",
+       "props": {
+        "Points": "38.5925,32.973,0;38.5925,0,0;41.4075,0,0;41.4075,32.973,0;41.9075,32.973,0;41.9075,16.939,0;69.7275,16.939,0;69.7275,62.744,0;10.2725,62.744,0;10.2725,16.939,0;38.0925,16.939,0;38.0925,32.973,0",
+        "SegmentTypes": "",
+        "Closed": "True",
+        "Covered": "True",
+        "Holes": ""
+       },
+       "suppressed": false
+      }
+     ],
+     "material": "vacuum",
+     "solve_inside": true,
+     "model": true,
+     "color": "#d8a040",
+     "transparency": 0.0,
+     "wireframe": false,
+     "visible": true,
+     "consumed_by": null,
+     "group": "PCB F.Cu",
+     "orientation": "stk_F_Cu"
+    },
+    {
+     "name": "B_Cu_1",
+     "history": [
+      {
+       "kind": "CreatePolyline",
+       "props": {
+        "Points": "80,0,0;80,80,0;0,80,0;0,0,0",
+        "SegmentTypes": "",
+        "Closed": "True",
+        "Covered": "True",
+        "Holes": ""
+       },
+       "suppressed": false
+      }
+     ],
+     "material": "vacuum",
+     "solve_inside": true,
+     "model": true,
+     "color": "#d8a040",
+     "transparency": 0.0,
+     "wireframe": false,
+     "visible": true,
+     "consumed_by": null,
+     "group": "PCB B.Cu",
+     "orientation": "stk_B_Cu"
+    },
+    {
+     "name": "Rectangle1",
+     "history": [
+      {
+       "kind": "CreateRectangle",
+       "props": {
+        "Position": "38.5925,0,1.5596",
+        "Axis": "Y",
+        "XSize": "2.815",
+        "YSize": "1",
+        "ZSize": "-1.524"
+       },
+       "suppressed": false
+      }
+     ],
+     "material": "vacuum",
+     "solve_inside": true,
+     "model": true,
+     "color": "#8080ff",
+     "transparency": 0.0,
+     "wireframe": false,
+     "visible": true,
+     "consumed_by": null,
+     "group": "",
+     "orientation": "Global"
+    }
+   ],
+   "boundaries": [
+    {
+     "name": "Cu_F_Cu",
+     "kind": "Finite Conductivity",
+     "props": {
+      "UseMaterial": "True",
+      "Material": "copper",
+      "Conductivity": "58000000",
+      "Permeability": "1",
+      "Roughness": "0um",
+      "UseThickness": "True",
+      "Thickness": "stk_F_Cu_t",
+      "TwoSided": "True"
+     },
+     "faces": [],
+     "objects": [
+      "F_Cu_1"
+     ],
+     "edges": [],
+     "enabled": true
+    },
+    {
+     "name": "Cu_B_Cu",
+     "kind": "Finite Conductivity",
+     "props": {
+      "UseMaterial": "True",
+      "Material": "copper",
+      "Conductivity": "58000000",
+      "Permeability": "1",
+      "Roughness": "0um",
+      "UseThickness": "True",
+      "Thickness": "stk_B_Cu_t",
+      "TwoSided": "True"
+     },
+     "faces": [],
+     "objects": [
+      "B_Cu_1"
+     ],
+     "edges": [],
+     "enabled": true
+    }
+   ],
+   "excitations": [
+    {
+     "name": "1",
+     "kind": "Lumped Port",
+     "props": {
+      "PortNumber": "1",
+      "Impedance": "50ohm",
+      "IntegrationLine": "40,0,0.0356;40,0,1.5596",
+      "PortParasitics": "None",
+      "PortInductance": "0nH",
+      "PortCapacitance": "0pF",
+      "DeembedDistance": "0mm"
+     },
+     "faces": [],
+     "objects": [
+      "Rectangle1"
+     ],
+     "edges": [],
+     "enabled": true
+    }
+   ],
+   "mesh_ops": [],
+   "setups": [
+    {
+     "name": "Patch_Analysis",
+     "props": {
+      "Enabled": "True",
+      "SolutionFrequencyMode": "Single",
+      "Frequency": "1.5 GHz",
+      "MultiFrequencies": "1GHz,2GHz",
+      "LowFrequency": "1GHz",
+      "HighFrequency": "10GHz",
+      "BroadbandFrequencies": "3",
+      "PortsOnly": "False",
+      "MaximumPasses": "15",
+      "MaximumDeltaS": "0.02",
+      "DeltaSQuantity": "Complex S",
+      "MaximumDeltaEnergy": "0.001",
+      "UseMatrixConvergence": "False",
+      "MaxDeltaMag": "0.02",
+      "MaxDeltaPhase": "2",
+      "UsePowerBalance": "False",
+      "MaxPowerBalance": "0.01",
+      "MaxDeltaEfficiency": "0.01",
+      "LambdaRefinement": "True",
+      "LambdaTarget": "0.3333",
+      "UseFreeSpaceLambda": "False",
+      "PercentRefinement": "30",
+      "MaximumRefinement": "1000000",
+      "MinimumPasses": "2",
+      "MinimumConvergedPasses": "1",
+      "BasisOrder": "First Order",
+      "CurvedElements": "True",
+      "ConvergePortZo": "True",
+      "PortZoTolerance": "0.3",
+      "Solver": "Auto",
+      "ErrorInclusion": "50",
+      "RefinementRatio": "0.6",
+      "GrowthRate": "1.6",
+      "EnforceRefinementPercent": "True",
+      "RefinementMethod": "hzAURA (EMerge)",
+      "SaveFields": "True",
+      "Threads": "0",
+      "_BasisNames": "v2"
+     },
+     "sweeps": [
+      {
+       "name": "Initial_Sweep",
+       "props": {
+        "Enabled": "True",
+        "SweepType": "Interpolating",
+        "Distribution": "Linear Step",
+        "Start": "1GHz",
+        "Stop": "2 GHz",
+        "Step": "0.005GHz",
+        "Count": "101",
+        "SamplesPerDecade": "20",
+        "Points": "1GHz;2GHz",
+        "SaveFields": "False",
+        "SaveFarFields": "False",
+        "ErrorTolerance": "0.5",
+        "MaxSolutions": "50",
+        "Parallel": "False"
+       }
+      },
+      {
+       "name": "Gain_Sweep",
+       "props": {
+        "Enabled": "True",
+        "SweepType": "Discrete",
+        "Distribution": "Linear Step",
+        "Start": "1.45GHz",
+        "Stop": "1.55 GHz",
+        "Step": "0.005GHz",
+        "Count": "101",
+        "SamplesPerDecade": "20",
+        "Points": "1GHz;2GHz",
+        "SaveFields": "False",
+        "SaveFarFields": "True",
+        "ErrorTolerance": "0.5",
+        "MaxSolutions": "250",
+        "Parallel": "False"
+       }
+      },
+      {
+       "name": "Fine_Tuning_Sweep",
+       "props": {
+        "Enabled": "True",
+        "SweepType": "Interpolating",
+        "Distribution": "Linear Step",
+        "Start": "1.48GHz",
+        "Stop": "1.52GHz",
+        "Step": "0.0005GHz",
+        "Count": "101",
+        "SamplesPerDecade": "20",
+        "Points": "1GHz;2GHz",
+        "SaveFields": "False",
+        "SaveFarFields": "False",
+        "ErrorTolerance": "0.5",
+        "MaxSolutions": "250",
+        "Parallel": "True"
+       }
+      }
+     ],
+     "eigen": false
+    }
+   ],
+   "spheres": [
+    {
+     "name": "Infinite Sphere1",
+     "props": {
+      "CoordinateSystem": "Global",
+      "PhiStart": "0deg",
+      "PhiStop": "360deg",
+      "PhiStep": "2deg",
+      "ThetaStart": "0deg",
+      "ThetaStop": "180deg",
+      "ThetaStep": "2deg"
+     }
+    }
+   ],
+   "reports": [
+    {
+     "name": "Plot_S11",
+     "kind": "Rectangular",
+     "solution": "Patch_Analysis : Fine_Tuning_Sweep",
+     "traces": [
+      "dB(S(1,1))"
+     ],
+     "props": {}
+    },
+    {
+     "name": "3D Polar Gain Plot",
+     "kind": "3D Polar Plot",
+     "solution": "Setup1 : LastAdaptive",
+     "traces": [
+      "dB(GainTotal)"
+     ],
+     "props": {}
+    },
+    {
+     "name": "Gain Rectangular Plot",
+     "kind": "Antenna Parameters",
+     "solution": "Patch_Analysis : Gain_Sweep",
+     "traces": [
+      "dB(PeakGain)",
+      "dB(PeakRealizedGain)",
+      "dB(PeakDirectivity)"
+     ],
+     "props": {}
+    },
+    {
+     "name": "Input_Impedance",
+     "kind": "Rectangular",
+     "solution": "Patch_Analysis : Fine_Tuning_Sweep",
+     "traces": [
+      "re(Z(1,1))",
+      "im(Z(1,1))"
+     ],
+     "props": {}
+    },
+    {
+     "name": "Smith_Chart_Feed",
+     "kind": "Smith Chart",
+     "solution": "Patch_Analysis : Fine_Tuning_Sweep",
+     "traces": [
+      "dB(S(1,1))"
+     ],
+     "props": {}
+    }
+   ],
+   "field_plots": [],
+   "coord_systems": [
+    {
+     "name": "stk_Board",
+     "kind": "Relative",
+     "reference": "Global",
+     "props": {
+      "Mode": "Axis/Position",
+      "Origin": "0,0,0",
+      "XAxis": "1,0,0",
+      "YPoint": "0,1,0",
+      "Phi": "0deg",
+      "Theta": "0deg",
+      "Psi": "0deg"
+     }
+    },
+    {
+     "name": "stk_B_Cu",
+     "kind": "Relative",
+     "reference": "stk_Board",
+     "props": {
+      "Mode": "Axis/Position",
+      "Origin": "0,0,stk_B_Cu_zs",
+      "XAxis": "1,0,0",
+      "YPoint": "0,1,0",
+      "Phi": "0deg",
+      "Theta": "0deg",
+      "Psi": "0deg"
+     }
+    },
+    {
+     "name": "stk_F_Cu",
+     "kind": "Relative",
+     "reference": "stk_Board",
+     "props": {
+      "Mode": "Axis/Position",
+      "Origin": "0,0,stk_F_Cu_zs",
+      "XAxis": "1,0,0",
+      "YPoint": "0,1,0",
+      "Phi": "0deg",
+      "Theta": "0deg",
+      "Psi": "0deg"
+     }
+    }
+   ],
+   "field_exprs": [],
+   "field_funcs": [],
+   "optimetrics": [],
+   "parametrics": [],
+   "working_cs": "Global",
+   "notes": "",
+   "stackup": {
+    "layers": [
+     {
+      "name": "F.Cu",
+      "kind": "Copper",
+      "thickness": "35.6um",
+      "material": "copper",
+      "permittivity": "",
+      "loss_tangent": "",
+      "subtype": "",
+      "representation": "Sheet",
+      "fill": "",
+      "origin": {
+       "thickness": "file",
+       "material": "assumed"
+      },
+      "file_material": ""
+     },
+     {
+      "name": "F.Cu/B.Cu",
+      "kind": "Dielectric",
+      "thickness": "1.524mm",
+      "material": "KB-6167F",
+      "permittivity": "",
+      "loss_tangent": "",
+      "subtype": "",
+      "representation": "Sheet",
+      "fill": "",
+      "origin": {
+       "thickness": "file",
+       "material": "user",
+       "permittivity": "user",
+       "loss_tangent": "user"
+      },
+      "file_material": "KB-6167F"
+     },
+     {
+      "name": "B.Cu",
+      "kind": "Copper",
+      "thickness": "35.6um",
+      "material": "copper",
+      "permittivity": "",
+      "loss_tangent": "",
+      "subtype": "",
+      "representation": "Sheet",
+      "fill": "",
+      "origin": {
+       "thickness": "file",
+       "material": "assumed"
+      },
+      "file_material": ""
+     }
+    ],
+    "nominal_thickness": "1.6256mm",
+    "source": "job file FR4_Patch_1p5_V3-job.gbrjob",
+    "cs": "Global",
+    "plane": "XY",
+    "copper_files": 2,
+    "file_layer_count": 2,
+    "generator": "KiCad Pcbnew 10.0.8",
+    "not_simulated": [
+     {
+      "name": "Top Solder Mask",
+      "side": "top",
+      "thickness": "15.2um"
+     },
+     {
+      "name": "Bottom Solder Mask",
+      "side": "bottom",
+      "thickness": "15.2um"
+     }
+    ]
+   },
+   "components": [],
+   "wires": [],
+   "connectors": []
+  },
+  {
    "name": "Patch_V3",
    "units": "mm",
    "kind": "3d",
@@ -1271,6 +1760,15 @@
       "im(Z(1,1))"
      ],
      "props": {}
+    },
+    {
+     "name": "Smith_Chart_Feed",
+     "kind": "Smith Chart",
+     "solution": "Patch_Analysis : Fine_Tuning_Sweep",
+     "traces": [
+      "dB(S(1,1))"
+     ],
+     "props": {}
     }
    ],
    "field_plots": [],
@@ -1425,9 +1923,31 @@
    "permeability_tensor": "",
    "loss_tangent_tensor": "",
    "emsutil_key": ""
+  },
+  {
+   "name": "KB-6167_Lossles",
+   "permittivity": "4.65",
+   "permeability": "1",
+   "conductivity": "0",
+   "loss_tangent": "0",
+   "magnetic_loss_tangent": "0",
+   "color": "#bebebe",
+   "pec": false,
+   "library": "Project",
+   "description": "",
+   "dispersion": "None",
+   "measured_frequency": "1GHz",
+   "eps_static": "4.6",
+   "eps_infinity": "4.2",
+   "relaxation_frequency": "1GHz",
+   "anisotropic": false,
+   "permittivity_tensor": "",
+   "permeability_tensor": "",
+   "loss_tangent_tensor": "",
+   "emsutil_key": ""
   }
  ],
- "open_design": "Patch_V3",
+ "open_design": "Patch_V4",
  "format": "hertzon-project",
  "version": 2
 }
