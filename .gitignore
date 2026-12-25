@@ -235,9 +235,12 @@ __marimo__/
 .history/
 
 # Generated patch antenna fabrication exports
-/Projects/Project1_Patch_Antenna/KiCAD_Files/**/*.gbr
-/Projects/Project1_Patch_Antenna/KiCAD_Files/**/*.gbrjob
-/Projects/Project1_Patch_Antenna/KiCAD_Files/**/report.txt
+/Projects/Project1_Patch_Antenna/Prototype */KiCAD_Files/**/*.gbr
+/Projects/Project1_Patch_Antenna/Prototype */KiCAD_Files/**/*.gbrjob
+/Projects/Project1_Patch_Antenna/Prototype */KiCAD_Files/**/report.txt
 
 # Windows download metadata
 *:Zone.Identifier
+
+# Local prototype backups include raw simulation results.
+/Projects/Project1_Patch_Antenna/Prototype */*_snapshot.zip
